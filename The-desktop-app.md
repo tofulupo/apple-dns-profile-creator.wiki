@@ -11,5 +11,5 @@ turn it off.
 
 ![The Settings window of the macOS app, half in dark and half in light mode](images/desktop_settings.png)
 
-To sign profiles with a Keychain certificate, see
+To sign profiles with a certificate from your Keychain or a security key, see
 [Signing profiles](Signing-profiles).

@@ -21,9 +21,9 @@ What is different from Mullvad's profile:
 - Mullvad signed its profile. The one from the website isn't signed, so the
   device shows "Not Signed" when installing. It works the same.
 - The desktop app can sign it, but only with a signing certificate that has its
-  private key in your Keychain
-  ([Signing with the Keychain](Signing-profiles#signing-with-the-keychain)). You
-  can
+  private key in your Keychain or on a security key
+  ([Signing with a certificate](Signing-profiles#signing-with-a-certificate)).
+  You can
   [make a self-signed one](Signing-profiles#create-a-self-signed-signing-certificate);
   devices then show "Not Verified" unless they trust it.
 - The new profile has its own ID, so the device keeps the old one until you
